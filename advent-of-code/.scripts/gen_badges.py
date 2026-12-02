@@ -34,7 +34,7 @@ HEADERS = {
 }
 COOKIES = {"session": SID}
 STAR = "⭐"
-YEARS = list(range(2025, 2014, -1))
+YEARS = list(range(2026, 2014, -1))
 NUM_YEARS = len(YEARS)
 
 
